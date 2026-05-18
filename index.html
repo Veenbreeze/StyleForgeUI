@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LumaLedger Operations Dashboard</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">L</span>
+          <div>
+            <strong>LumaLedger</strong>
+            <span>Finance OS</span>
+          </div>
+        </div>
+
+        <nav class="nav nav-pills flex-column gap-1">
+          <a class="nav-link active" aria-current="page" href="#overview">
+            <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
+            Overview
+          </a>
+          <a class="nav-link" href="#payments">
+            <i class="bi bi-credit-card-2-front" aria-hidden="true"></i>
+            Payments
+          </a>
+          <a class="nav-link" href="#clients">
+            <i class="bi bi-people" aria-hidden="true"></i>
+            Clients
+          </a>
+          <a class="nav-link" href="#controls">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            Controls
+          </a>
+          <a class="nav-link" href="#settings">
+            <i class="bi bi-sliders" aria-hidden="true"></i>
+            Settings
+          </a>
+        </nav>
+
+        <div class="sidebar-card">
+          <p class="eyebrow mb-1">Brand Guide</p>
+          <p class="mb-3">Emerald confidence, ink typography, warm surfaces, and precise data spacing.</p>
+          <button class="btn btn-sm btn-light w-100" type="button">
+            <i class="bi bi-palette2" aria-hidden="true"></i>
+            View Tokens
+          </button>
+        </div>
+      </aside>
+
+      <main id="main" class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow mb-1">Quarterly Close</p>
+            <h1>Operations Dashboard</h1>
+          </div>
+
+          <div class="topbar-actions">
+            <label class="search-field">
+              <span class="visually-hidden">Search accounts, payments, or clients</span>
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="search" placeholder="Search ledger" autocomplete="off">
+            </label>
+            <button class="btn btn-outline-primary" type="button">
+              <i class="bi bi-download" aria-hidden="true"></i>
+              Export
+            </button>
+            <button class="btn btn-primary" type="button">
+              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              New Payment
+            </button>
+          </div>
+        </header>
+
+        <section id="overview" class="hero-band" aria-labelledby="balance-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Available Balance</p>
+            <h2 id="balance-title">$842,390.00</h2>
+            <p>Cash position is up 12.4% versus the previous close cycle, with three priority approvals left.</p>
+            <div class="hero-actions">
+              <button class="btn btn-light" type="button">
+                <i class="bi bi-send-check" aria-hidden="true"></i>
+                Release Batch
+              </button>
+              <button class="btn btn-outline-light" type="button">Review Exceptions</button>
+            </div>
+          </div>
+          <div class="cash-card" aria-label="Cashflow trend summary">
+            <div class="cash-card-top">
+              <span>Cashflow</span>
+              <span class="badge text-bg-success">Healthy</span>
+            </div>
+            <div class="bars" aria-hidden="true">
+              <span style="height: 46%"></span>
+              <span style="height: 62%"></span>
+              <span style="height: 38%"></span>
+              <span style="height: 74%"></span>
+              <span style="height: 56%"></span>
+              <span style="height: 84%"></span>
+              <span style="height: 68%"></span>
+            </div>
+            <div class="cash-card-bottom">
+              <strong>+18.6%</strong>
+              <span>Projected liquidity lift</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="metric-grid" aria-label="Key account metrics">
+          <article class="metric-card">
+            <div class="metric-icon bg-primary-subtle text-primary">
+              <i class="bi bi-bank" aria-hidden="true"></i>
+            </div>
+            <p>Total deposits</p>
+            <strong>$1.28M</strong>
+            <span class="trend-positive">+9.8% this month</span>
+          </article>
+          <article class="metric-card">
+            <div class="metric-icon bg-warning-subtle text-warning-emphasis">
+              <i class="bi bi-hourglass-split" aria-hidden="true"></i>
+            </div>
+            <p>Pending review</p>
+            <strong>23</strong>
+            <span>5 high-priority items</span>
+          </article>
+          <article class="metric-card">
+            <div class="metric-icon bg-success-subtle text-success">
+              <i class="bi bi-check2-circle" aria-hidden="true"></i>
+            </div>
+            <p>Approved today</p>
+            <strong>148</strong>
+            <span class="trend-positive">96% straight-through</span>
+          </article>
+          <article class="metric-card">
+            <div class="metric-icon bg-info-subtle text-info-emphasis">
+              <i class="bi bi-activity" aria-hidden="true"></i>
+            </div>
+            <p>Risk score</p>
+            <strong>Low</strong>
+            <span>2 controls updated</span>
+          </article>
+        </section>
+
+        <div class="content-grid">
+          <section id="payments" class="panel" aria-labelledby="payments-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow mb-1">Payments</p>
+                <h2 id="payments-title">Approval Queue</h2>
+              </div>
+              <div class="btn-group" role="group" aria-label="Filter payment queue">
+                <input type="radio" class="btn-check" name="queue-filter" id="filter-all" checked>
+                <label class="btn btn-outline-secondary" for="filter-all">All</label>
+                <input type="radio" class="btn-check" name="queue-filter" id="filter-flagged">
+                <label class="btn btn-outline-secondary" for="filter-flagged">Flagged</label>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <caption class="visually-hidden">Recent payment approvals</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Client</th>
+                    <th scope="col">Amount</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Owner</th>
+                    <th scope="col"><span class="visually-hidden">Action</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong>Orbit Supply Co.</strong>
+                      <span>Invoice #LL-4821</span>
+                    </td>
+                    <td>$48,250</td>
+                    <td><span class="badge text-bg-warning">Review</span></td>
+                    <td>M. Patel</td>
+                    <td><button class="btn btn-sm btn-outline-primary" type="button">Open</button></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Riverstone Labs</strong>
+                      <span>Payroll batch</span>
+                    </td>
+                    <td>$126,910</td>
+                    <td><span class="badge text-bg-success">Ready</span></td>
+                    <td>A. Chen</td>
+                    <td><button class="btn btn-sm btn-outline-primary" type="button">Open</button></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Cobalt Studio</strong>
+                      <span>Vendor settlement</span>
+                    </td>
+                    <td>$18,400</td>
+                    <td><span class="badge text-bg-danger">Flagged</span></td>
+                    <td>D. Brooks</td>
+                    <td><button class="btn btn-sm btn-outline-primary" type="button">Open</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <aside id="controls" class="panel" aria-labelledby="controls-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow mb-1">Controls</p>
+                <h2 id="controls-title">Release Settings</h2>
+              </div>
+            </div>
+
+            <form class="release-form">
+              <div>
+                <label for="batch-name" class="form-label">Batch name</label>
+                <input id="batch-name" class="form-control" type="text" value="May close - priority">
+              </div>
+
+              <div>
+                <label for="release-window" class="form-label">Release window</label>
+                <select id="release-window" class="form-select">
+                  <option>Today, 4:00 PM</option>
+                  <option>Tomorrow, 9:00 AM</option>
+                  <option>Manual release</option>
+                </select>
+              </div>
+
+              <fieldset>
+                <legend class="form-label">Approval rules</legend>
+                <div class="form-check form-switch">
+                  <input class="form-check-input" type="checkbox" role="switch" id="dual-approval" checked>
+                  <label class="form-check-label" for="dual-approval">Require dual approval</label>
+                </div>
+                <div class="form-check form-switch">
+                  <input class="form-check-input" type="checkbox" role="switch" id="risk-scan" checked>
+                  <label class="form-check-label" for="risk-scan">Run risk scan before release</label>
+                </div>
+              </fieldset>
+
+              <button class="btn btn-primary w-100" type="button">
+                <i class="bi bi-lock-fill" aria-hidden="true"></i>
+                Save Controls
+              </button>
+            </form>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
